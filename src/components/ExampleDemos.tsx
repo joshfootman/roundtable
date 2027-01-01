@@ -25,7 +25,7 @@ export function ExampleDemos({
   return (
     <div
       ref={ref}
-      className="demo-content relative mx-shell mb-shell -mt-(--stage-lift) min-h-0 flex-1 overflow-y-auto rounded-inset-shell"
+      className="demo-content relative mx-shell -mt-(--stage-lift) mb-shell min-h-0 flex-1 overflow-y-auto rounded-inset-shell"
     >
       <section
         aria-labelledby="example-demos-heading"
@@ -110,6 +110,15 @@ export function ExampleDemos({
             )
           })}
         </div>
+        <p className="pt-8 pb-2 text-center text-sm text-muted">
+          Made by Josh Footman,{' '}
+          <a
+            href="https://namtoof.com/"
+            className="rounded-chip text-foreground underline underline-offset-4 outline-offset-2 focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            namtoof
+          </a>
+        </p>
       </section>
     </div>
   )
